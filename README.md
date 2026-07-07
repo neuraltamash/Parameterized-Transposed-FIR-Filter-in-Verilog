@@ -178,7 +178,7 @@ Changing these parameters allows the filter to be adapted for different FIR conf
 
 ## Author
 
-**Mohd Maaz Quraishi**
+**Altamash Ayaz**
 
 Department of Electronics and Communication Engineering
 
